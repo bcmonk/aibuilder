@@ -583,6 +583,8 @@ Then classify the intended delivery level:
 **Why it matters**
 The delivery class should determine the engineering, security, maintenance, and governance burden. A prototype should not inherit production overhead, but a personal tool should not quietly become production because other people start depending on it.
 
+**Dependency promotion gate:** Reclassify a personal tool before others rely on it, it touches shared data, it is publicly deployed, or it can take consequential action. At that point name an owner and authoritative source, add change review, history and rollback, and assess the relevant access, security, and governance controls.
+
 ---
 
 ### Use “citizen SDLC” thinking
