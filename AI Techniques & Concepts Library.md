@@ -328,6 +328,8 @@ For a consequential workflow, do not limit evaluation to final-output scoring. G
 
 **For claimed self-improvement or optimization, separate the observed score gain from the proposed mechanism, transfer evidence, and regressions.** A benchmark increase may reflect a narrow bug fix, harness artifact, or task-specific optimization; do not promote it to general capability or autonomy evidence without tests that distinguish those explanations.
 
+**Use capability-triggered control transitions.** Before expanding a workflow’s model capability, tool access, data sensitivity, action authority, or unattended recurrence, define the specific evidence and controls required to cross that boundary: scoped identity and permissions, evaluation and process-review access, logging, human approval where needed, and a tested rollback or disable path. Treat the transition as unapproved until those conditions are met; a capability gain alone is not authorization to widen autonomy.
+
 **Make independence reviewable**
 Document the evaluator's scope, access and exclusions, conflicts, reporting recipient, authority to raise findings, and follow-up process. An evaluator is not independent merely because of its label or because it is external.
 
