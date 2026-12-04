@@ -473,6 +473,8 @@ A model can be better overall yet still be the wrong choice for a particular wor
 **Try now**
 Keep 5–10 representative tasks and rerun them when a meaningful new model arrives. Record which model/setting becomes the default for each task rather than declaring one global winner.
 
+**When evaluating an open-weight base model, test adaptation rather than only its out-of-box score.** For a low-risk representative task, compare a hosted baseline with the candidate before and after a bounded adaptation; hold acceptance criteria constant and record accepted quality, review time, total cost, data-handling constraints, operational burden, and portability. Treat a claimed sovereignty benefit as unproven until the team can identify who controls the training data, adapted behavior, evaluations, deployment, permissions, traces, and exit path.
+
 Benchmark the whole workflow, not the model in isolation: hold task, context, tools, acceptance criteria, and human review constant while comparing model/settings, then record where access, harness, UX, or handoff friction changes the result.
 
 When a new model improves aggregate benchmarks or price but changes interaction style, test its fit separately for each workflow. Include an end-to-end completion check—missing facts, unfinished build steps, unusable handoffs, and required human correction—so a lower headline cost does not hide a higher cost of rework.
