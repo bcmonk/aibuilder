@@ -20,6 +20,9 @@ Keep durable context, memory exports, and important instructions in an inspectab
 **Freshness and ownership**
 Treat the context layer as a maintained product: name an owner, define its authoritative sources and refresh signal, and test a representative task after material changes. Context that is broad but stale can degrade an agent as surely as missing context; preserve provenance and a correction path so the team can inspect, update, or revoke it.
 
+**Context observability**
+Before relying on an agent for a consequential workflow, compare its actual accessible sources, instructions, memory, tools, and permissions with the context you intended it to have; correct material gaps and rerun one representative task. Treat unexplained output changes as a context-system issue to inspect before attributing them to model quality.
+
 **Try now**
 - Create a 150–300 word role/context profile.
 - Include goals, constraints, preferred communication style, and what the AI should challenge.
