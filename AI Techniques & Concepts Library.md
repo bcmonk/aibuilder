@@ -246,6 +246,7 @@ Reliable knowledge-work agents need explicit acceptance criteria.
 **Examples**
 - Every factual claim has a source.
 - Sources meet a freshness threshold.
+- Mutation tests deliberately break one requirement at a time and verify that the checks fail.
 - Vendor claims are labeled as vendor claims.
 - Facts are separated from hypotheses.
 - Uncertainty is surfaced.
