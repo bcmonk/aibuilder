@@ -363,6 +363,8 @@ When a consequential AI workflow fails or nearly fails, preserve the trace, iden
 
 **Treat patch velocity as a control.** For internet-exposed or agent-operated workflows, predefine asset ownership, emergency isolation, credential rotation, deployment rollback, and an evidence-backed deadline for applying critical fixes; rehearse the path before a disclosure turns it into an adversarial race.
 
+**Maintain crypto-agility evidence before it is urgent.** For systems that depend on cryptographic protocols or libraries, keep an owned inventory of dependencies, replacement options, test paths, rollback conditions, and evidence required to approve a migration; rehearse one bounded upgrade before a vulnerability disclosure, capability shift, or mandate forces the schedule. A cryptographic control is not operationally resilient merely because a stronger standard exists.
+
 **Plan for remediation asymmetry.** As AI accelerates vulnerability discovery and exploit development, do not assume patching alone will keep pace. For critical AI-enabled or internet-exposed workflows, predefine and rehearse the first-hour path to inventory affected assets, isolate them, rotate credentials, roll back, and produce evidence that each control completed.
 
 Before treating an agentic evaluation as evidence, verify that its safeguards, monitoring, execution harness, permissions, and stop conditions materially match production; document any exceptions and their risk acceptance.
