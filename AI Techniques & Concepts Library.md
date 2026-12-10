@@ -17,6 +17,9 @@ Better context can improve quality more than repeatedly rewriting prompts, and p
 **Portability check**
 Keep durable context, memory exports, and important instructions in an inspectable format that can move between tools; treat an agent’s convenience layer as replaceable. Before granting a connected agent new access, document what it receives, where it runs, whether it trains on that data, and how its memory and permissions can be exported or revoked.
 
+**Interoperability check**
+Define a model-neutral context interface: identify the portable context, skills, connectors, and permissions separately; test that a substitute agent can use the same approved context without silently expanding its access. Shared standards reduce switching cost, but never substitute for ownership or access review.
+
 **Freshness and ownership**
 Treat the context layer as a maintained product: name an owner, define its authoritative sources and refresh signal, and test a representative task after material changes. Context that is broad but stale can degrade an agent as surely as missing context; preserve provenance and a correction path so the team can inspect, update, or revoke it.
 
