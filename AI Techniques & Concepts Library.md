@@ -489,6 +489,8 @@ When a new model improves aggregate benchmarks or price but changes interaction 
 
 Treat higher effort as a testable setting, not a quality default: benchmark low, medium, and high effort on representative tasks, and retain the lowest setting that meets the acceptance bar. More reasoning can add cost, latency, or counterproductive second-guessing.
 
+**Route by verified outcome, not model prestige.** Start from a measurable business acceptance criterion, use a capable model to establish a trace-backed baseline, then route routine cases to the lowest-cost model/effort that passes the same evaluation; reserve higher capability for defined edge cases. Recheck performance after context, task, or model changes.
+
 For a recurring, low-risk task that can be completed by either typing or voice, compare the two interaction modes. Record output acceptance, correction/rework, elapsed time, and context or privacy constraints. Treat voice as a workflow choice to validate, not a default assumed to be faster or suitable everywhere.
 
 Also separate **efficiency models** from **opportunity models**. An efficiency model should earn its place by doing known work better, faster, cheaper, or with less supervision. An opportunity model should be tested against work that was previously impractical or outside the team's skill set. Do not judge a genuinely new capability only with yesterday's benchmark slate.
