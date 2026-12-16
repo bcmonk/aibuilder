@@ -215,6 +215,7 @@ For a loop that can run independently, define:
 - machine-checkable stopping criteria
 - fail-safes such as turn/time/cost caps
 - an economic boundary: the unit of work being funded, per-run budget, expected value or quality threshold, and the observation that triggers stop, review, or escalation
+- For work whose quality may improve with time, treat each time budget as an experiment: record output quality at the budget, cost, and defect or revision findings after review; extend the budget only when the incremental gain beats the next-best use of that spend.
 - sandbox or permission boundaries
 - escalation condition
 - For recurring judgment calls, maintain a reviewable decision-precedent record: decision, rationale, scope, owner, and expiry/review trigger. Let agents apply it to routine cases, log the match, and escalate novel, conflicting, or low-confidence cases rather than treating prior decisions as unbounded authority.
