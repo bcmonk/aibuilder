@@ -139,6 +139,8 @@ Then classify:
 - AI-delegated with approval
 - AI-delegated autonomously
 
+**For Human/AI duets, define the interaction contract.** State what the human directs continuously, what the AI may do between check-ins, how either party interrupts or escalates, and which outcome requires human acceptance. A visible real-time interface is not itself a control; choose the interaction mode by reversibility, observability, and the cost of correction.
+
 **DC angle**
 Audit account research, pre-call prep, discovery-question generation, architecture recap, follow-up drafting, enablement, and knowledge maintenance.
 
