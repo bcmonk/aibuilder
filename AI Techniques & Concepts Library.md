@@ -166,6 +166,8 @@ For one recurring deliverable, explicitly define:
 ### Optimize the whole workflow, not just the AI-accelerated step
 Measure AI productivity at the level of the outcome, not only the task it makes faster. A large local gain can produce a much smaller end-to-end gain when review, integration, decision-making, handoffs, or release capacity remain unchanged.
 
+**Set the new definition of enough.** When agents make more generation possible, explicitly define the outcome, quality bar, stopping point, and the capacity that should be reclaimed rather than silently reinvested. Track the resulting review queue and human workload alongside throughput; an AI workflow has not improved the system if it turns newly available capacity into a permanent expectation of more work.
+
 **Weak-link principle**
 Once AI accelerates one part of a workflow, throughput becomes constrained by the slowest or least adaptable remaining part. The bottleneck may move rather than disappear, and faster production can simply create a larger queue for people downstream.
 
