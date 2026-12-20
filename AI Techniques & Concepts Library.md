@@ -692,6 +692,8 @@ For AI-generated artifacts, pair automated verification with a human-readable ow
 
 When using an AI-generated simulation or rehearsal, treat it as a hypothesis generator rather than evidence: state what the environment represents and omits, test a small decision inside it, and require a real-world check before a consequential conclusion becomes action.
 
+When AI makes candidate generation cheap, make validation capacity a first-class design constraint: bound the candidate set, define the evidence or real-world check that could change the decision, assign an owner, and record why the selected candidate—not merely the most fluent one—earned further action.
+
 ---
 
 ## Opportunity Discovery
