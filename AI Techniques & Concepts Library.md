@@ -177,6 +177,8 @@ Once AI accelerates one part of a workflow, throughput becomes constrained by th
 
 **Stage consequential commitments behind evidence gates.** When demand, cost, capability, or control uncertainty is high, make the next commitment reversible enough to buy the observation needed: set an explicit trigger, a budget or scope cap, and a review date. Do not mistake a forecast for evidence; expand only when the agreed signal clears the agreed threshold.
 
+**Make failures loud before scaling.** For an AI-assisted workflow, define what counts as a failed, empty, or stale run; ensure it fails visibly to a named owner rather than reporting default success; and test that the alert and recovery path work before adding more automation. A quiet failure is not a successful run.
+
 **Try now**
 For one AI-assisted workflow:
 - map the path from request to customer- or business-facing outcome
