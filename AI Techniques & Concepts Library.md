@@ -343,6 +343,8 @@ For a consequential workflow, do not limit evaluation to final-output scoring. G
 
 **Use capability-triggered control transitions.** Before expanding a workflow’s model capability, tool access, data sensitivity, action authority, or unattended recurrence, define the specific evidence and controls required to cross that boundary: scoped identity and permissions, evaluation and process-review access, logging, human approval where needed, and a tested rollback or disable path. Treat the transition as unapproved until those conditions are met; a capability gain alone is not authorization to widen autonomy.
 
+**Make provider-imposed capability controls legible.** When a model provider limits a consequential capability, record the restriction's scope, whether it is visible or silent, its fallback and recovery path, and the evidence that it reduces the intended harmful action without creating unbounded legitimate-work failure. Treat an unexplained behavior change as an incident to investigate, not evidence that a control is working.
+
 **Test the control path, not only the threat story.** For a proposed AI safeguard, map the claimed capability → access → action → harm path, then identify which actor must comply, who can bypass it, the evidence that would show it reduces the harmful action, and the authority or friction it creates. Do not treat a vivid forecast or a compliance mechanism as proof that the intervention reaches the stated threat.
 
 **Make independence reviewable**
