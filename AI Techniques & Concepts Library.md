@@ -220,6 +220,8 @@ For a loop that can run independently, define:
 - output artifact
 - machine-checkable stopping criteria
 - fail-safes such as turn/time/cost caps
+- model/configuration assumptions, including effort level and context assets; test them against a clean baseline when the workflow changes
+- an explicit task handoff: direct instructions, the full task, a checkable definition of success, and a token or time budget
 - an economic boundary: the unit of work being funded, per-run budget, expected value or quality threshold, and the observation that triggers stop, review, or escalation
 - For work whose quality may improve with time, treat each time budget as an experiment: record output quality at the budget, cost, and defect or revision findings after review; extend the budget only when the incremental gain beats the next-best use of that spend.
 - sandbox or permission boundaries
