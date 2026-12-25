@@ -485,6 +485,9 @@ Judge each model and effort setting on:
 - task-appropriate communication characteristics (for example: directness, calibrated uncertainty, constructive challenge, and explanation style)
 - deployment model and operational burden
 - actual availability and access restrictions
+
+**Treat restricted frontier access as a continuity and governance constraint, not a performance advantage.** When a provider offers a capable model only to selected partners or under a special contract, document the access terms, public-release assumptions, use restrictions, auditability, data/control boundaries, and a fallback that meets the workflow's acceptance bar. Do not make a critical workflow depend on capability that a team cannot independently provision, evaluate, or retain.
+
 - harness/tool compatibility and human handoff requirements
 - data retention, residency, and sovereignty requirements
 
